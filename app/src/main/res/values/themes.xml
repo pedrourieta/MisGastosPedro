@@ -1,0 +1,8 @@
+<resources>
+    <style name="Tema.MisGastos" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">@color/azul</item>
+        <item name="android:colorAccent">@color/verde</item>
+        <item name="android:windowBackground">@color/fondo</item>
+        <item name="android:statusBarColor">@color/azul</item>
+    </style>
+</resources>

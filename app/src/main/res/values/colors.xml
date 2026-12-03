@@ -1,0 +1,8 @@
+<resources>
+    <color name="azul">#193052</color>
+    <color name="verde">#138971</color>
+    <color name="fondo">#F2F5F9</color>
+    <color name="blanco">#FFFFFF</color>
+    <color name="texto">#1E2833</color>
+    <color name="gris">#6B7785</color>
+</resources>

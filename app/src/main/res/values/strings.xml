@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Mis Gastos</string>
+    <string name="total_mes">Total de gastos</string>
+    <string name="agregar">Agregar gasto</string>
+    <string name="guardar">Guardar</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="eliminar">Eliminar</string>
+    <string name="eliminar_titulo">¿Eliminar este gasto?</string>
+    <string name="descripcion">Descripción</string>
+    <string name="monto">Monto</string>
+    <string name="categoria">Categoría</string>
+    <string name="nuevo_gasto">Nuevo gasto</string>
+    <string name="mis_movimientos">Mis movimientos</string>
+    <string name="sin_gastos">Aún no hay gastos registrados</string>
+    <string name="datos_invalidos">Escribe una descripción y un monto válido</string>
+</resources>
